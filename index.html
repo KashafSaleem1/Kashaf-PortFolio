@@ -1,145 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Kashaf Saleem — Frontend Developer and UI/UX Design learner. Explore web projects and skills.">
-  <title>Kashaf Saleem | Frontend Developer & UI/UX Designer</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    html { scroll-behavior: smooth; }
-    body { background: #09090f; color: #f8fafc; }
-    .project-card { transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
-    .project-card:hover { transform: translateY(-7px); border-color: #a78bfa; box-shadow: 0 18px 45px rgba(139,92,246,.13); }
-    .skill-card { transition: transform .2s ease, border-color .2s ease; }
-    .skill-card:hover { transform: translateY(-4px); border-color: #a78bfa; }
-  </style>
-</head>
-<body class="text-white">
-<header class="sticky top-0 z-50 border-b border-white/10 bg-[#09090f]/95 backdrop-blur">
-  <nav class="max-w-6xl mx-auto px-6 py-5 flex flex-wrap justify-between items-center gap-4">
-    <a href="#home" class="text-2xl font-bold text-purple-400">Kashaf<span class="text-white">.</span></a>
-    <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm sm:text-base text-gray-300">
-      <a href="#home" class="hover:text-purple-400">Home</a>
-      <a href="#about" class="hover:text-purple-400">About</a>
-      <a href="#skills" class="hover:text-purple-400">Skills</a>
-      <a href="#projects" class="hover:text-purple-400">Projects</a>
-      <a href="#design" class="hover:text-purple-400">UI/UX</a>
-      <a href="#contact" class="hover:text-purple-400">Contact</a>
-    </div>
-  </nav>
-</header>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body>
+       <header>
+        <h2>Delicious Restaurant</h2>
+        <h5>Fresh Food . Great Taste</h5>
+        <nav>
+<ul>
 
-<main>
-<section id="home" class="min-h-[78vh] flex items-center">
-  <div class="max-w-6xl mx-auto px-6 py-20 w-full">
-    <p class="text-purple-400 text-lg mb-4">Hello, I'm</p>
-    <h1 class="text-5xl md:text-7xl font-bold mb-6">Kashaf <span class="text-purple-400">Saleem</span></h1>
-    <h2 class="text-2xl md:text-3xl text-gray-300 mb-6">Frontend Developer <span class="text-purple-400">|</span> UI/UX Design Learner</h2>
-    <p class="text-gray-400 max-w-2xl text-lg leading-8 mb-8">
-      I am an ADP Computer Science student who enjoys building clean, responsive and user-friendly web experiences.
-      I work with HTML, CSS, JavaScript and Tailwind CSS, and I am developing my skills in UI/UX design and modern web technologies.
-    </p>
-    <div class="flex flex-wrap gap-4">
-      <a href="#projects" class="bg-purple-600 hover:bg-purple-700 px-7 py-3 rounded-lg font-semibold">Explore My Projects</a>
-      <a href="#contact" class="border border-purple-500 px-7 py-3 rounded-lg hover:bg-purple-500/10">Contact Me</a>
-    </div>
-    <p class="text-gray-500 text-sm mt-8">Based in Pakistan · Open to suitable internships and junior opportunities</p>
-  </div>
-</section>
+   <li><a href="#home">Home</a></li>
+  <li><a href="#about">About</a></li>  
+    <li><a href="#menu">Menu</a></li>
+   <li><a href="#contact">Contact</a></li> 
+</ul>
+        </nav>
+    </header>
+    <main class="main-wrapper">
+        <section class="first" id="home">
+            <img class="pic" src="./image.png"/>
+            <h3>Welcome to Delicious Resturant</h3><br/>
+            <p>Enjoy freshly cooked meals prepared by professional chefs</p><br/>
+            <a class="book" href="#">Book Your Table</a>
 
-<section id="about" class="py-20 bg-[#11111b]">
-  <div class="max-w-5xl mx-auto px-6">
-    <h2 class="text-4xl font-bold text-center mb-10">About <span class="text-purple-400">Me</span></h2>
-    <div class="max-w-3xl mx-auto text-center">
-      <p class="text-gray-400 text-lg leading-8">
-        I am currently pursuing ADP Computer Science. I enjoy turning ideas into practical websites and learning how design and development work together.
-        Through my projects, I have practiced building page layouts, navigation, interactive elements, menu search and responsive sections.
-        I am continuously improving my problem-solving, frontend development and design skills.
-      </p>
-    </div>
-  </div>
-</section>
+        </section>
+        <section id="about">
+            <h2 class="colo">About Us</h2><br/>
+            <p>We have been serving delicious food since 2010. Our mission is to provide quality food with excellent customer service</p>
+        </section>
+        <section class="bio-section" id="menu">
+            <h2>Our Menu</h2><br/>
+            <div>
+                <div class="duo">
+                    <h5>Zinger Burger</h5>
+                    <p>Price: Rs. 650</p><br/>
+                </div>
+                <div class="duo">
+                    <h5>Chicken Pizza</h5>
+                    <p>Price: Rs. 1200</p><br/>
+                </div>
+                <div class="duo">
+                    <h5>Pasta Alfredo</h5>
+                    <p>Price: Rs. 900</p><br/>
+                </div>
+                <div class="duo">
+                    <h5>Cold Coffee</h5>
+                    <p>Price: Rs. 350</p>
+                </div>
+            </div>
 
-<section id="skills" class="py-20">
-  <div class="max-w-6xl mx-auto px-6">
-    <h2 class="text-4xl font-bold text-center mb-12">My <span class="text-purple-400">Skills</span></h2>
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
-      <div class="skill-card bg-[#151520] p-6 rounded-xl text-center border border-white/10"><h3 class="text-xl font-bold text-orange-400">HTML5</h3><p class="text-gray-400 mt-2 text-sm">Page structure</p></div>
-      <div class="skill-card bg-[#151520] p-6 rounded-xl text-center border border-white/10"><h3 class="text-xl font-bold text-blue-400">CSS3</h3><p class="text-gray-400 mt-2 text-sm">Styling & layouts</p></div>
-      <div class="skill-card bg-[#151520] p-6 rounded-xl text-center border border-white/10"><h3 class="text-xl font-bold text-yellow-400">JavaScript</h3><p class="text-gray-400 mt-2 text-sm">DOM & interactions</p></div>
-      <div class="skill-card bg-[#151520] p-6 rounded-xl text-center border border-white/10"><h3 class="text-xl font-bold text-cyan-300">Tailwind CSS</h3><p class="text-gray-400 mt-2 text-sm">Utility-first styling</p></div>
-      <div class="skill-card bg-[#151520] p-6 rounded-xl text-center border border-white/10"><h3 class="text-xl font-bold text-red-400">Git</h3><p class="text-gray-400 mt-2 text-sm">Version control basics</p></div>
-      <div class="skill-card bg-[#151520] p-6 rounded-xl text-center border border-white/10"><h3 class="text-xl font-bold text-gray-100">GitHub</h3><p class="text-gray-400 mt-2 text-sm">Repositories & collaboration</p></div>
-      <div class="skill-card bg-[#151520] p-6 rounded-xl text-center border border-white/10"><h3 class="text-xl font-bold text-green-400">Node.js</h3><p class="text-gray-400 mt-2 text-sm">Fundamentals</p></div>
-      <div class="skill-card bg-[#151520] p-6 rounded-xl text-center border border-white/10"><h3 class="text-xl font-bold text-blue-300">TypeScript</h3><p class="text-gray-400 mt-2 text-sm">Fundamentals</p></div>
-      <div class="skill-card bg-[#151520] p-6 rounded-xl text-center border border-white/10"><h3 class="text-xl font-bold text-pink-300">UI Design</h3><p class="text-gray-400 mt-2 text-sm">Visual interface basics</p></div>
-      <div class="skill-card bg-[#151520] p-6 rounded-xl text-center border border-white/10"><h3 class="text-xl font-bold text-purple-300">UX Design</h3><p class="text-gray-400 mt-2 text-sm">User-focused thinking</p></div>
-      <div class="skill-card bg-[#151520] p-6 rounded-xl text-center border border-white/10"><h3 class="text-xl font-bold text-orange-300">Figma</h3><p class="text-gray-400 mt-2 text-sm">Learning design workflow</p></div>
-    </div>
-    <p class="text-gray-500 text-sm text-center mt-6">Skill levels vary; I am actively practicing and building projects.</p>
-  </div>
-</section>
-
-<section id="projects" class="py-20 bg-[#11111b]">
-  <div class="max-w-6xl mx-auto px-6">
-    <h2 class="text-4xl font-bold text-center mb-4">Featured <span class="text-purple-400">Projects</span></h2>
-    <p class="text-gray-400 text-center mb-12">Select a project to open its website.</p>
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
-      <a href="./projects/coffee-cove/index.html" target="_blank" rel="noopener noreferrer" class="project-card block bg-[#191925] rounded-2xl overflow-hidden border border-white/10">
-        <div class="h-48 bg-[#6F4E37] flex items-center justify-center"><span class="text-7xl">☕</span></div>
-        <div class="p-6"><p class="text-purple-400 text-xs uppercase tracking-widest mb-2">Coffee shop website</p><h3 class="text-2xl font-bold mb-3">Coffee Cove</h3><p class="text-gray-400 leading-7">A coffee shop website featuring a coffee menu, search interaction, order buttons and themed content sections.</p><p class="text-purple-300 text-sm mt-5">HTML · Tailwind CSS · JavaScript</p><span class="inline-block mt-5 text-white font-semibold">Open Project ↗</span></div>
-      </a>
-      <a href="./projects/delicious-restaurant/index.html" target="_blank" rel="noopener noreferrer" class="project-card block bg-[#191925] rounded-2xl overflow-hidden border border-white/10">
-        <div class="h-48 bg-[#5b1717] flex items-center justify-center"><span class="text-7xl">🍽️</span></div>
-        <div class="p-6"><p class="text-purple-400 text-xs uppercase tracking-widest mb-2">Restaurant website</p><h3 class="text-2xl font-bold mb-3">Delicious Restaurant</h3><p class="text-gray-400 leading-7">A restaurant landing page with menu items, special offer, about section and contact information.</p><p class="text-purple-300 text-sm mt-5">HTML · CSS · JavaScript</p><span class="inline-block mt-5 text-white font-semibold">Open Project ↗</span></div>
-      </a>
-      <a href="./projects/57-dentcare/docter.html" target="_blank" rel="noopener noreferrer" class="project-card block bg-[#191925] rounded-2xl overflow-hidden border border-white/10">
-        <div class="h-48 bg-[#d9f5e5] flex items-center justify-center"><span class="text-7xl">🦷</span></div>
-        <div class="p-6"><p class="text-purple-400 text-xs uppercase tracking-widest mb-2">Dental care website</p><h3 class="text-2xl font-bold mb-3">57 Dentcare</h3><p class="text-gray-400 leading-7">A dental clinic website concept with treatment cards, about content, testimonials and consultation form layout.</p><p class="text-purple-300 text-sm mt-5">HTML · Tailwind CSS</p><span class="inline-block mt-5 text-white font-semibold">Open Project ↗</span></div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<section id="design" class="py-20">
-  <div class="max-w-5xl mx-auto px-6 text-center">
-    <h2 class="text-4xl font-bold mb-6">UI/UX <span class="text-purple-400">Design</span></h2>
-    <p class="text-gray-400 text-lg leading-8 max-w-3xl mx-auto">
-      I am learning user interface and user experience principles, including layout, visual hierarchy, consistency and user-friendly navigation.
-      I am also exploring Figma for wireframes and interface design.
-    </p>
-  </div>
-</section>
-
-<section class="py-20 bg-[#11111b]">
-  <div class="max-w-4xl mx-auto px-6 text-center">
-    <h2 class="text-4xl font-bold mb-6">Education</h2>
-    <div class="bg-[#191925] p-8 rounded-2xl border border-purple-500/30">
-      <h3 class="text-2xl font-bold">ADP Computer Science</h3>
-      <p class="text-purple-400 mt-3">Currently studying · 3rd Semester</p>
-      <p class="text-gray-400 mt-3">Building knowledge in programming, computer science and web development.</p>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="py-20">
-  <div class="max-w-4xl mx-auto px-6 text-center">
-    <h2 class="text-4xl font-bold mb-6">Let's <span class="text-purple-400">Connect</span></h2>
-    <p class="text-gray-400 text-lg mb-8">I am interested in suitable internships, junior frontend opportunities and learning collaborations.</p>
-    <div class="bg-[#191925] p-8 rounded-2xl border border-white/10">
-      <p class="text-purple-400 font-semibold">Name</p><p class="text-gray-300 mt-1 mb-5">Kashaf Saleem</p>
-      <p class="text-purple-400 font-semibold">Location</p><p class="text-gray-300 mt-1 mb-5">Pakistan</p>
-      <p class="text-gray-500 text-sm">Add your professional email and GitHub profile links here before sharing this portfolio with employers.</p>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer class="py-7 text-center border-t border-white/10">
-  <p class="text-gray-500">© 2026 Kashaf Saleem. All Rights Reserved.</p>
-  <p class="text-purple-400 mt-2">Frontend Developer · UI/UX Design Learner</p>
-  <a href="#home" class="inline-block mt-4 text-sm text-gray-400 hover:text-purple-400">Back to top ↑</a>
-</footer>
-</body>
+        </section>
+        <section >
+            <h2>Special Offer</h2><br/>
+            <p>🔥Buy One Pizza Get One Free Every Friday!</p>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2><br/><br/>
+            <p>Email: info@restaurant.com</p>
+            <p>Phone: +92 300 1234567</p>
+            <p>Addres: Faisalabad, Pakistan</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy 2026 Delicious Resturant</p>
+    </footer>
+        
+      <script src="./index.js"></script>  
+    </body>
 </html>
+
+
+
+
+
