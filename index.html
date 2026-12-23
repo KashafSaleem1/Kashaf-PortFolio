@@ -1,278 +1,81 @@
-
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kashaf Saleem | Frontend Developer</title>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body>
+       <header>
+        <h2>Delicious Restaurant</h2>
+        <h5>Fresh Food . Great Taste</h5>
+        <nav>
+<ul>
 
-    <script src="https://cdn.tailwindcss.com"></script>
-</head>
-
-<body class="bg-[#09090f] text-white">
-
-    <!-- NAVBAR -->
-    <header class="border-b border-white/10">
-        <nav class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
-            <h1 class="text-2xl font-bold text-purple-400">
-                Kashaf<span class="text-white">.</span>
-            </h1>
-
-            <div class="hidden md:flex gap-8 text-gray-300">
-                <a href="#home" class="hover:text-purple-400">Home</a>
-                <a href="#about" class="hover:text-purple-400">About</a>
-                <a href="#skills" class="hover:text-purple-400">Skills</a>
-                <a href="#projects" class="hover:text-purple-400">Projects</a>
-                <a href="#contact" class="hover:text-purple-400">Contact</a>
-            </div>
+   <li><a href="#home">Home</a></li>
+  <li><a href="#about">About</a></li>  
+    <li><a href="#menu">Menu</a></li>
+   <li><a href="#contact">Contact</a></li> 
+</ul>
         </nav>
     </header>
+    <main class="main-wrapper">
+        <section class="first" id="home">
+            <img class="pic" src="./image.png"/>
+            <h3>Welcome to Delicious Resturant</h3><br/>
+            <p>Enjoy freshly cooked meals prepared by professional chefs</p><br/>
+            <a class="book" href="#">Book Your Table</a>
 
-    <!-- HERO SECTION -->
-    <section id="home" class="min-h-[85vh] flex items-center">
-        <div class="max-w-6xl mx-auto px-6 py-20 w-full">
-
-            <p class="text-purple-400 text-lg mb-4">
-                Hello, I'm
-            </p>
-
-            <h1 class="text-5xl md:text-7xl font-bold mb-6">
-                Kashaf <span class="text-purple-400">Saleem</span>
-            </h1>
-
-            <h2 class="text-2xl md:text-3xl text-gray-300 mb-6">
-                Aspiring Frontend Developer
-            </h2>
-
-            <p class="text-gray-400 max-w-xl text-lg leading-8 mb-8">
-                I am an ADP Computer Science student currently
-                in my 3rd semester. I enjoy creating modern,
-                responsive and user-friendly websites.
-                I am continuously learning and improving
-                my development skills.
-            </p>
-
-            <div class="flex flex-wrap gap-4">
-                <a href="#projects"
-                   class="bg-purple-600 hover:bg-purple-700 px-7 py-3 rounded-lg font-semibold">
-                    View My Projects
-                </a>
-
-                <a href="#contact"
-                   class="border border-purple-500 px-7 py-3 rounded-lg hover:bg-purple-500/10">
-                    Contact Me
-                </a>
+        </section>
+        <section id="about">
+            <h2 class="colo">About Us</h2><br/>
+            <p>We have been serving delicious food since 2010. Our mission is to provide quality food with excellent customer service</p>
+        </section>
+        <section class="bio-section" id="menu">
+            <h2>Our Menu</h2><br/>
+            <div>
+                <div class="duo">
+                    <h5>Zinger Burger</h5>
+                    <p>Price: Rs. 650</p><br/>
+                </div>
+                <div class="duo">
+                    <h5>Chicken Pizza</h5>
+                    <p>Price: Rs. 1200</p><br/>
+                </div>
+                <div class="duo">
+                    <h5>Pasta Alfredo</h5>
+                    <p>Price: Rs. 900</p><br/>
+                </div>
+                <div class="duo">
+                    <h5>Cold Coffee</h5>
+                    <p>Price: Rs. 350</p>
+                </div>
             </div>
 
-        </div>
-    </section>
-
-    <!-- ABOUT SECTION -->
-    <section id="about" class="py-24 bg-[#11111b]">
-        <div class="max-w-6xl mx-auto px-6">
-
-            <h2 class="text-4xl font-bold text-center mb-12">
-                About <span class="text-purple-400">Me</span>
-            </h2>
-
-            <div class="max-w-3xl mx-auto text-center">
-                <p class="text-gray-400 text-lg leading-8">
-                    My name is Kashaf Saleem. I am a passionate
-                    Computer Science student currently pursuing
-                    ADP Computer Science in my 3rd semester.
-
-                    I have knowledge of HTML, CSS and JavaScript,
-                    along with basic knowledge of Git, GitHub,
-                    Node.js and TypeScript.
-
-                    I am continuously learning new technologies
-                    and looking for opportunities to gain practical
-                    experience in web development.
-                </p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- SKILLS SECTION -->
-    <section id="skills" class="py-24">
-        <div class="max-w-6xl mx-auto px-6">
-
-            <h2 class="text-4xl font-bold text-center mb-14">
-                My <span class="text-purple-400">Skills</span>
-            </h2>
-
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-
-                <div class="bg-[#151520] p-8 rounded-xl text-center border border-white/10 hover:border-purple-500">
-                    <h3 class="text-2xl font-bold text-orange-400">HTML</h3>
-                    <p class="text-gray-400 mt-2">Web Structure</p>
-                </div>
-
-                <div class="bg-[#151520] p-8 rounded-xl text-center border border-white/10 hover:border-purple-500">
-                    <h3 class="text-2xl font-bold text-blue-400">CSS</h3>
-                    <p class="text-gray-400 mt-2">Web Styling</p>
-                </div>
-
-                <div class="bg-[#151520] p-8 rounded-xl text-center border border-white/10 hover:border-purple-500">
-                    <h3 class="text-2xl font-bold text-yellow-400">JavaScript</h3>
-                    <p class="text-gray-400 mt-2">Basic Knowledge</p>
-                </div>
-
-                <div class="bg-[#151520] p-8 rounded-xl text-center border border-white/10 hover:border-purple-500">
-                    <h3 class="text-2xl font-bold text-purple-400">Tailwind CSS</h3>
-                    <p class="text-gray-400 mt-2">CSS Framework</p>
-                </div>
-
-                <div class="bg-[#151520] p-8 rounded-xl text-center border border-white/10 hover:border-purple-500">
-                    <h3 class="text-2xl font-bold text-red-400">Git</h3>
-                    <p class="text-gray-400 mt-2">Basic Knowledge</p>
-                </div>
-
-                <div class="bg-[#151520] p-8 rounded-xl text-center border border-white/10 hover:border-purple-500">
-                    <h3 class="text-2xl font-bold text-gray-200">GitHub</h3>
-                    <p class="text-gray-400 mt-2">Basic Knowledge</p>
-                </div>
-
-                <div class="bg-[#151520] p-8 rounded-xl text-center border border-white/10 hover:border-purple-500">
-                    <h3 class="text-2xl font-bold text-green-400">Node.js</h3>
-                    <p class="text-gray-400 mt-2">Basic Knowledge</p>
-                </div>
-
-                <div class="bg-[#151520] p-8 rounded-xl text-center border border-white/10 hover:border-purple-500">
-                    <h3 class="text-2xl font-bold text-blue-300">TypeScript</h3>
-                    <p class="text-gray-400 mt-2">Basic Knowledge</p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- PROJECTS SECTION -->
-    <section id="projects" class="py-24 bg-[#11111b]">
-        <div class="max-w-6xl mx-auto px-6">
-
-            <h2 class="text-4xl font-bold text-center mb-14">
-                My <span class="text-purple-400">Projects</span>
-            </h2>
-
-            <div class="grid md:grid-cols-3 gap-8">
-
-                <div class="bg-[#191925] rounded-xl overflow-hidden border border-white/10">
-                    <div class="h-40 bg-gradient-to-br from-purple-600 to-pink-500 flex items-center justify-center">
-                        <span class="text-4xl">☕</span>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-3">Coffee Cove</h3>
-                        <p class="text-gray-400 leading-7">
-                            A modern coffee shop website with
-                            coffee menus and responsive design.
-                        </p>
-                        <p class="text-purple-400 mt-4">HTML | Tailwind CSS | JavaScript</p>
-                    </div>
-                </div>
-
-                <div class="bg-[#191925] rounded-xl overflow-hidden border border-white/10">
-                    <div class="h-40 bg-gradient-to-br from-blue-600 to-purple-500 flex items-center justify-center">
-                        <span class="text-4xl">✓</span>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-3">To Do List</h3>
-                        <p class="text-gray-400 leading-7">
-                            A task management application
-                            to organize daily activities.
-                        </p>
-                        <p class="text-purple-400 mt-4">HTML | Tailwind CSS | JavaScript</p>
-                    </div>
-                </div>
-
-                <div class="bg-[#191925] rounded-xl overflow-hidden border border-white/10">
-                    <div class="h-40 bg-gradient-to-br from-pink-600 to-orange-500 flex items-center justify-center">
-                        <span class="text-4xl">💻</span>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-3">Business Website</h3>
-                        <p class="text-gray-400 leading-7">
-                            A responsive business landing page
-                            with a clean and modern layout.
-                        </p>
-                        <p class="text-purple-400 mt-4">HTML | CSS | Tailwind CSS</p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- EDUCATION SECTION -->
-    <section class="py-24">
-        <div class="max-w-6xl mx-auto px-6">
-
-            <h2 class="text-4xl font-bold text-center mb-12">
-                My <span class="text-purple-400">Education</span>
-            </h2>
-
-            <div class="max-w-xl mx-auto bg-[#151520] p-8 rounded-xl border border-purple-500/30">
-                <h3 class="text-2xl font-bold">
-                    ADP Computer Science
-                </h3>
-                <p class="text-purple-400 mt-3">
-                    Currently Studying – 3rd Semester
-                </p>
-                <p class="text-gray-400 mt-3">
-                    Continuously learning programming,
-                    web development and computer science concepts.
-                </p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="py-24 bg-[#11111b]">
-        <div class="max-w-4xl mx-auto px-6 text-center">
-
-            <h2 class="text-4xl font-bold mb-6">
-                Contact <span class="text-purple-400">Me</span>
-            </h2>
-
-            <p class="text-gray-400 mb-12">
-                I am open to part-time opportunities,
-                internships and learning experiences.
-            </p>
-
-            <div class="bg-[#191925] p-8 rounded-xl border border-white/10 space-y-6">
-
-                <div>
-                    <h3 class="text-purple-400 font-semibold">Name</h3>
-                    <p class="text-gray-300 mt-2">Kashaf Saleem</p>
-                </div>
-
-                <div>
-                    <h3 class="text-purple-400 font-semibold">Phone</h3>
-                    <p class="text-gray-300 mt-2">03455619551</p>
-                </div>
-
-                <div>
-                    <h3 class="text-purple-400 font-semibold">Location</h3>
-                    <p class="text-gray-300 mt-2">
-                        Samundri, Faisalabad, Pakistan
-                    </p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="py-6 text-center border-t border-white/10">
-        <p class="text-gray-500">
-            © 2026 Kashaf Saleem. All Rights Reserved.
-        </p>
-        <p class="text-purple-400 mt-2">
-            Aspiring Frontend Developer
-        </p>
+        </section>
+        <section >
+            <h2>Special Offer</h2><br/>
+            <p>🔥Buy One Pizza Get One Free Every Friday!</p>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2><br/><br/>
+            <p>Email: info@restaurant.com</p>
+            <p>Phone: +92 300 1234567</p>
+            <p>Addres: Faisalabad, Pakistan</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy 2026 Delicious Resturant</p>
     </footer>
-
-</body>
+        
+      <script src="./index.js"></script>  
+    </body>
 </html>
+
+
+
+
+
